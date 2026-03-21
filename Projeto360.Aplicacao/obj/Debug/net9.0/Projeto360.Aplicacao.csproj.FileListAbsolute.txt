@@ -1,0 +1,17 @@
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\bin\Debug\net9.0\Projeto360.Aplicacao.deps.json
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\bin\Debug\net9.0\Projeto360.Aplicacao.dll
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\bin\Debug\net9.0\Projeto360.Aplicacao.pdb
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto360.Aplicacao.GeneratedMSBuildEditorConfig.editorconfig
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto360.Aplicacao.AssemblyInfoInputs.cache
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto360.Aplicacao.AssemblyInfo.cs
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto360.Aplicacao.csproj.CoreCompileInputs.cache
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto360.Aplicacao.dll
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\refint\Projeto360.Aplicacao.dll
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto360.Aplicacao.pdb
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\ref\Projeto360.Aplicacao.dll
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\bin\Debug\net9.0\Projeto360.Dominio.dll
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\bin\Debug\net9.0\Projeto360.Repositorio.dll
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\bin\Debug\net9.0\Projeto360.Repositorio.pdb
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\bin\Debug\net9.0\Projeto360.Dominio.pdb
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto360.Aplicacao.csproj.AssemblyReference.cache
+C:\Aluno\Projetos\Projeto360\Projeto360.Aplicacao\obj\Debug\net9.0\Projeto3.4D101380.Up2Date
